@@ -1,0 +1,1 @@
+ein computer um den rand von wax zu suchen
