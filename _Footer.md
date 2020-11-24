@@ -1,0 +1,1 @@
+wenn du dich fragst, wieso man so was wissen will, dann denke ich, dass das ein nicht von der hand zu weisender fragenkatalog ist.
